@@ -1,3 +1,9 @@
+2/9/2020  
+
+I have been very busy since the last post.  Unable to get solid time to be work on the project, without interruptions.  However, I did manage to create mine first stock order today.  Even if it was only through a unit test.  TDA's order object is a bit confusing.  I am only able to create a basic stock limit buy or sell, but that is all the functionality my bot will need for the time being.  
+
+It's a small milestone, but still exciting never the less.  
+
 1/26/2020
 
 Well I have been working on this for 30 days.  I am still excited to create a useful stock bot.  I am unsure that it will be useful to anyone other then myself.  
