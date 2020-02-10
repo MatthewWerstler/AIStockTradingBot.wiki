@@ -4,6 +4,10 @@ I have been very busy since the last post.  Unable to get solid time to be work 
 
 It's a small milestone, but still exciting never the less.  
 
+Someone asked me the other day if my stock trading bot was raking in money yet.  Which is pretty funny.  At this point I am excited for to make me a couple extra cents on my trades.  I freely admit to everyone the way I trade is more like gambling.  I take a guess at a stocks high and low the night before trading day and make a buy that triggers a sell.  Then hope the market goes down early and up in the afternoon.  Then I check to see what happened in the evening after the market has closed.  Evening when I make a good trade, after reviewing the charts I generally see clear opportunities were had I been watching I would have let the stock ride for a large margin.  Worst yet had I been watching I would have cancelled the buy.  Building a few of these tweaks will improve my odds of success.  Even a fraction of a percent improvement is a big deal in this sort of market strategy.  That's really what I am hoping to see in 2020, one tiny function at a time.  
+
+generally I buy 101 shares and try to sell 100 of them for more then the 101 cost me.  My AI bot account won't have enough capital for that.  Instead I am just be testing it on a single share or a handful of them to see how it fairs.  Now that I have orders almost fully mapped out, watch lists, and price quotes mapped out.  Maybe someday very soon I will rake in a pile of pennies..  And that would be pretty cool.
+
 1/26/2020
 
 Well I have been working on this for 30 days.  I am still excited to create a useful stock bot.  I am unsure that it will be useful to anyone other then myself.  
