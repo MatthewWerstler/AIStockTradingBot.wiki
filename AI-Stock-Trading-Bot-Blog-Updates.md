@@ -1,3 +1,9 @@
+2/23/2020
+
+I have moved the Console application another project, because it didn't seem useful to anyone.  Started working on a Xamarin Android application in a private repository.  Decided not to share it, because I am using it learning Xamarin.  I picked Xamarin Android over native because I could plug C# .Net libraries into it.  Which forced me to convert all my .Net Core libraries to Standard .Net. 
+
+I would be happy to share my private AI Stock Trading Bot repositories with developers interested in contributing.  Otherwise I am still giving away the only partially completed TD Ameritrade Standard .Net wrapper I know of, with the logic to pull history, account wish lists, and handle orders.
+
 2/9/2020  
 
 I have been very busy since the last post.  Unable to get solid time to be work on the project, without interruptions.  However, I did manage to create mine first stock order today.  Even if it was only through a unit test.  TDA's order object is a bit confusing.  I am only able to create a basic stock limit buy or sell, but that is all the functionality my bot will need for the time being.  
