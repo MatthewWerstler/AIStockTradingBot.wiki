@@ -1,6 +1,6 @@
 Welcome to the AIStockTradingBot wiki!
 
-WARNING: Using this software will probably lose you money. The owners and contributors will not be liable for any losses.  Even if losses are caused by programmatic bug.
+**WARNING:** Using this software will probably lose you money. The owners and contributors will not be liable for any losses.  Even if losses are caused by programmatic bug.
 
 # Why the AIStockTradingBot was created.
 
